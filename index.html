@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff4f1">
+  <title>A Little Something for Natalie ❤️</title>
+  <meta name="description" content="A little letter, made with care, for Natalie.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header class="page topline">
+    <div class="brand">A little something</div>
+    <div>For Natalie <span aria-hidden="true">♡</span></div>
+  </header>
+
+  <main>
+    <section class="page hero">
+      <span class="heart-orbit one" aria-hidden="true">♥</span>
+      <span class="heart-orbit two" aria-hidden="true">♡</span>
+      <span class="heart-orbit three" aria-hidden="true">♥</span>
+      <div>
+        <div class="eyebrow">A note from the heart</div>
+        <h1>Hey,<br><em>Natalie.</em></h1>
+        <p class="hero-copy">I made a little corner of the internet just for you. There's something I've wanted to say, and I thought it deserved more than an ordinary message.</p>
+        <button class="button" id="startBtn">Open your little surprise <span aria-hidden="true">♡</span></button>
+        <div class="tiny-note">Take your time. This is just for you.</div>
+      </div>
+    </section>
+
+    <section class="page section" id="letter">
+      <div class="section-heading">
+        <div class="eyebrow">A few words I mean</div>
+        <h2>Something from my heart</h2>
+        <p>Sometimes the simplest things are the hardest to say out loud.</p>
+      </div>
+      <div class="letter-wrap">
+        <article class="letter-card">
+          <div class="letter-top"><span>A little letter · just for you</span><span class="seal" aria-hidden="true">♥</span></div>
+          <h3>Dear Natalie,</h3>
+          <div class="letter-text">
+            <p>Natalie ❤️,</p>
+            <p>I honestly don't know where to begin because this is something I've kept inside for quite a long time.</p>
+            <p>The truth is, I've developed feelings for you, and it's been more than just a passing feeling. With time, I've come to realise that you mean much more to me than I ever expected.</p>
+            <p>I've tried to convince myself to keep it to myself, perhaps because I was afraid of what might happen if I told you. The thought of things becoming awkward between us or possibly losing what we already have has always held me back.</p>
+            <p>But I've realised that sometimes, you have to be brave enough to say what your heart has been holding for so long.</p>
+            <p>I genuinely like you, Natalie. I love the person you are, and there's something about you that makes you special to me. I don't know whether you feel the same way, but I would be dishonest if I continued acting like you're just any other person to me.</p>
+            <p>I'm not expecting you to give me an answer immediately, and I don't want you to feel pressured. Whatever your feelings are, I'll respect them.</p>
+            <p>I just couldn't keep this to myself anymore. You deserve to know. ❤️</p>
+          </div>
+          <div class="signature">With warmth & a little courage,</div>
+          <div class="signature" style="font-size:1.35rem;margin-top:4px">Someone who thinks you're special ♡</div>
+          <div class="hidden-note" id="extraNote">
+            <strong>One more thing…</strong><br>
+            You don't owe me a particular answer. I simply wanted you to know. Whatever your response, I'll respect it. Thank you for taking a moment to read this. ❤️
+          </div>
+          <div class="center">
+            <button class="button secondary" id="noteBtn" aria-expanded="false">There's one more thing…</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="page section">
+
+    <section class="page section" id="moments">
+      <div class="section-heading">
+        <div class="eyebrow">A few little moments</div>
+        <h2>A gallery for you, Natalie</h2>
+        <p>Some pictures, a few smiles, and a reminder of how lovely you are. Tap any photo to see it a little closer. ♡</p>
+      </div>
+      <div class="photo-gallery">
+        <button class="photo-card" type="button" data-full="images/natalie-01.jpg" aria-label="View photo 1"><img src="images/natalie-01.jpg" alt="Natalie enjoying a sunny outdoor moment" loading="lazy"><span class="photo-caption">A lovely little moment ♡</span></button>
+        <button class="photo-card" type="button" data-full="images/natalie-02.jpg" aria-label="View photo 2"><img src="images/natalie-02.jpg" alt="A portrait of Natalie" loading="lazy"><span class="photo-caption">Simply you</span></button>
+        <button class="photo-card" type="button" data-full="images/natalie-03.jpg" aria-label="View photo 3"><img src="images/natalie-03.jpg" alt="Natalie sharing smiles outdoors" loading="lazy"><span class="photo-caption">That beautiful smile</span></button>
+        <button class="photo-card" type="button" data-full="images/natalie-04.jpg" aria-label="View photo 4"><img src="images/natalie-04.jpg" alt="A favourite portrait of Natalie" loading="lazy"><span class="photo-caption">You have your own kind of beauty</span></button>
+        <button class="photo-card" type="button" data-full="images/natalie-05.jpg" aria-label="View photo 5"><img src="images/natalie-05.jpg" alt="A candid portrait of Natalie" loading="lazy"><span class="photo-caption">A moment to keep</span></button>
+        <button class="photo-card" type="button" data-full="images/natalie-06.jpg" aria-label="View photo 6"><img src="images/natalie-06.jpg" alt="Natalie outdoors" loading="lazy"><span class="photo-caption">Just being you ♡</span></button>
+      </div>
+    </section>
+    <div class="photo-lightbox" id="photoLightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">×</button>
+      <img id="lightboxImage" src="" alt="Expanded photo of Natalie">
+    </div>
+
+      <div class="quote">
+        <div class="quote-mark">“</div>
+        <p>Some feelings are too beautiful to keep hidden forever.</p>
+        <div class="eyebrow">And this is me being honest</div>
+      </div>
+    </section>
+
+    <section class="page section">
+      <div class="closing">
+        <div class="eyebrow">No expectations. Just honesty.</div>
+        <h2>I just wanted you to know how I feel.</h2>
+        <p>Thank you for being you, Natalie. Whatever happens next, I hope this little surprise brought a smile to your face.</p>
+        <button class="button" id="heartBtn">Send a little love <span aria-hidden="true">♥</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page">Made with <span class="footer-heart">♥</span>, a little courage, and Natalie in mind.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
